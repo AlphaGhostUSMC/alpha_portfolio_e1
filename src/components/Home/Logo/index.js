@@ -1,8 +1,8 @@
 import './index.scss'
 import LogoY from '../../../assets/images/Logo-Anim-Solid.png'
 import { useEffect, useRef } from 'react'
-import DrawSVGPlugin from 'gsap-trial/DrawSVGPlugin'
-import gsap from 'gsap-trial'
+import { gsap } from 'gsap'
+import { DrawSVGPlugin } from 'gsap/DrawSVGPlugin'
 
 
 const Logo = () => {
